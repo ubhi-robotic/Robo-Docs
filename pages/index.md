@@ -4,7 +4,7 @@
 
 ---
 
-## Apa Itu Komunitas Ini?
+## Apa Itu Komunitas Robotik?
 
 Kami adalah komunitas penggemar robotika dan IoT yang percaya pada **belajar sambil membangun**. Dari sistem embedded hingga IoT full-stack, kami berkolaborasi, mendokumentasikan, dan mendorong satu sama lain untuk menjadi insinyur yang siap industri.
 
