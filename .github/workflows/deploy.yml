@@ -20,15 +20,3 @@ jobs:
 
       - run: npm ci
       - run: npm run build
-
-      - name: Deploy Preview
-        if: github.event_name == 'pull_request'
-        run: npx tome deploy --preview
-        env:
-          TOME_TOKEN: ${{ secrets.TOME_TOKEN }}
-
-      - name: Deploy
-        if: github.event_name == 'push'
-        run: npx tome deploy
-        env:
-          TOME_TOKEN: ${{ secrets.TOME_TOKEN }}
