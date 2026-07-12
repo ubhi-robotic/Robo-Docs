@@ -1,45 +1,71 @@
+# Selamat Datang di Robo-Docs
+
+> **Dokumentasi Komunitas Robotika & IoT** — Tidak ada sumber kebenaran tunggal untuk belajar, membangun, dan berinovasi.
+
 ---
-title: Welcome
-description: Documentation for Robo-Docs, powered by Tome.
----
 
-# Robo-Docs
+## Apa Itu Komunitas Ini?
 
-Welcome to your documentation site. This project was scaffolded with [Tome](https://tome.center) — write in Markdown, ship beautiful docs.
+Kami adalah komunitas penggemar robotika dan IoT yang percaya pada **belajar sambil membangun**. Dari sistem embedded hingga IoT full-stack, kami berkolaborasi, mendokumentasikan, dan mendorong satu sama lain untuk menjadi insinyur yang siap industri.
 
-## Quick Start
+## Mengapa Kami Ada
 
-```bash
-npm run dev       # Start dev server at localhost:3000
-npm run build     # Build static site to out/
+- Banyak komunitas robotika tidak memiliki dokumentasi terstruktur yang persisten.
+- Pengetahuan sering hilang setelah proyek atau pertemuan berakhir.
+- Kami menghargai **pengetahuan terbuka** — apa yang kami pelajari hari ini menjadi fondasi untuk esok.
+
+## Apa yang Akan Kamu Pelajari
+
+| Area | Topik |
+|------|-------|
+| Embedded | ESP32, Arduino, STM32, Sensor, Aktuator |
+| Software | C++, Python, Linux, Git, CI/CD |
+| IoT | MQTT, Node-RED, Cloud IoT, Jaringan |
+| AI/ML | Computer Vision, Edge AI, Optimasi |
+| Hardware | Desain PCB, Soldering, Wiring, Mekanik Robotika |
+
+## Peta Belajar
+
+```mermaid
+flowchart LR
+    A[Fundamentals] --> B[Sistem Embedded]
+    B --> C[Protokol IoT]
+    C --> D[Robotika & Otomasi]
+    D --> E[AI & Computer Vision]
+    E --> F[Proyek Kelas Industri]
 ```
 
-## Project Structure
+## Budaya Kami
 
-```text
-Robo-Docs/
-├── tome.config.js         # Site configuration
-├── pages/                 # Documentation pages
-│   ├── index.md           # This page
-│   ├── tutorials/         # Step-by-step lessons
-│   ├── guides/            # Task-oriented how-tos
-│   ├── reference/         # Technical reference
-│   └── concepts/          # Explanations and architecture
-├── public/                # Static assets (images, fonts)
-└── package.json
-```
+- **Dokumentasikan semuanya** — Jika tidak didokumentasikan, itu tidak terjadi.
+- **Bagikan pengetahuan** — Ajarkan apa yang kamu pelajari.
+- **Bangun bersama** — Setiap proyek adalah usaha tim.
+- **Gagal maju** — Setiap kegagalan adalah pelajaran yang didokumentasikan untuk orang lain.
 
-This site follows the [Diataxis](https://diataxis.fr) documentation framework — four categories that serve different reader needs:
+## Tujuan Jangka Panjang
 
-| Category | Purpose | Example |
-|----------|---------|---------|
-| **Tutorials** | Learning-oriented. Walk a beginner through a task. | "Build your first docs site" |
-| **Guides** | Task-oriented. Solve a specific problem. | "Add a callout component" |
-| **Reference** | Information-oriented. Describe the machinery. | "Configuration options" |
-| **Concepts** | Understanding-oriented. Explain how things work. | "How file routing works" |
+- Membangun insinyur Robotika yang siap industri
+- Belajar dengan membangun proyek nyata
+- Berkontribusi ke Open Source
+- Mempersiapkan tim kompetisi (Arduino, ESP32, Tantangan Robotika)
+- Membangun produk IoT komersial
+- Mendorong riset dan inovasi
 
-## Next Steps
+---
 
-- **[Getting Started](/tutorials/getting-started)** — Build and customize your first page.
-- **[Components Guide](/guides/components)** — Add interactive elements to your docs.
-- **[Configuration Reference](/reference/config)** — Every option in `tome.config.js`.
+## Visi
+
+Menjadi **pusat keunggulan** dalam pendidikan Robotika & IoT, menghasilkan insinyur yang mampu merancang, membangun, dan menyebarkan sistem embedded kelas produksi.
+
+## Misi
+
+- Sesi pembelajaran terstruktur mingguan
+- Membangun dan mendokumentasikan proyek nyata
+- Berbagi pengetahuan melalui workshop dan dokumentasi
+- Mengikuti kompetisi nasional dan internasional
+- Menerbitkan dokumentasi teknis berkualitas tinggi
+- Saling membantu untuk berkembang
+
+---
+
+> *"Dokumentasi adalah jembatan antara apa yang kita ketahui dan apa yang akan kita capai."*
