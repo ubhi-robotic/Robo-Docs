@@ -16,7 +16,7 @@ export default {
     },
     {
       group: "Pertemuan",
-      pages: ["meetings/schedule", "meetings/template", "meetings/pertemuan_1"],
+      pages: ["meetings/schedule", "meetings/template", "meetings/pertemuan_1", "meetings/pertemuan_2", "meetings/pertemuan_3"],
     },
     {
       group: "Kompetisi",
